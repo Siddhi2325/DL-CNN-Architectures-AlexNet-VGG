@@ -84,6 +84,6 @@ opencv-python
 
 ## 👨‍💻 Author
 
-Jay Bankar <br>
+Siddhi Hon <br>
 Deep Learning / AI Enthusiast
 
